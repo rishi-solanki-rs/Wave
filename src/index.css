@@ -1,0 +1,27 @@
+/* Use a cool, retro-futuristic font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+:root {
+  --background-color: #0d0d0d;
+  --grid-background: #1a1a1a;
+  --text-color: #00ff41;
+  --glow-color: rgba(0, 255, 65, 0.75);
+  --border-color: #2a2a2a;
+}
+
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  text-align: center;
+  padding: 2rem;
+}
